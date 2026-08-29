@@ -1,0 +1,302 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+  font-family: "Work Sans", sans-serif;
+}
+.container {
+width: 80%;
+margin: auto;
+
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+margin-top: 40px;
+}
+.nav-logo {
+    display: flex;
+    align-items: center;
+}
+.nav-logo h3 {
+    font-weight: 600;
+    font-size: 25px;
+    margin-left: 6px;
+}
+.nav-logo img {
+    width: 50px;
+}
+/*NAV-LINKS*/
+.nav-links{
+    display: flex;
+    align-items: center;
+}
+.nav-links li{
+    list-style: none;
+    margin-left: 40px;
+    font-weight: 600;
+    font-size: 18px;
+}
+/* Hero Block */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hero-text {
+width: 40%;
+
+}
+.hero-text h4{
+    font-weight: 600;
+    font-size: 25px;
+    margin: 40px 0px 10px 0px;
+}
+.hero-text h1 {
+    font-weight: 700;
+    font-size: 50px;
+    margin: 10px 0;
+}
+.hero-text h1 span{
+    color: blue;
+    font-size: 60px;
+}
+.hero-text p{
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 40px;
+}
+
+/* Hero Btns */
+.hero-btns button{
+    font-size: 20px;
+    font-weight: 600;
+    background-color: white;
+    color: blue;
+    padding: 13px 40px;
+    border:2px solid blue;
+    border-radius: 50px;
+}
+
+.hero-btns button img {
+    width: 16px;
+}
+.hero-btns button:hover{
+    background-color: blue;
+    color: white;
+}
+.hero-img{
+    width: 40%;
+}
+/* SERVICE BLOCK */
+.services{
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+.services-title{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.services-title h4{
+font-weight: 600;
+font-size: 20px;
+text-transform: uppercase;
+color: blue;
+}
+.services-title h2{
+    font-weight: 700;
+    font-size: 45px;
+    text-transform: capitalize;
+     margin: 15;0;
+    
+}
+.services-title h2 span{
+    color: blue;
+}
+.services-title P{
+    width: 43%;
+    text-align: center;
+}
+.services-cards{
+    /* background-color: green; */
+    display: flex;
+    justify-content: space-between;
+}
+.services-card{
+    width: 400px;
+    border: 2px solid white;
+    padding: 30px 30px 45px;
+    border: 1px solid purple;
+}
+.services-card img {
+    width: 75px;
+}
+.services-card h3 {
+    font-weight: 700;
+    font-size: 25px;
+    margin: 10px 0;
+}
+.services-card p{
+    color: #333333;
+}
+.services-card a {
+    margin-top: 10px;
+    text-decoration: none;
+    display: inline-block;
+}.services-card a img{
+    width: 20px;
+    margin-left: 10px;
+    margin-top: 7%;
+    display: inline-block;
+}
+.services-card1{
+    display: flex;
+    align-items: center;
+}
+.services-card:hover{
+    background-color: #0077ff;
+}
+.services-card:hover h3,
+.services-card:hover p,
+.services-card:hover a span{
+    color: white;
+}
+
+/* OUR MILESTONES */
+.milestones{
+    background-color: #0077ff;
+    padding: 100px 0 150px;
+}
+.milestones h4{
+    font-weight: 600;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #e9efff;
+    text-align: center;
+}
+.milestones h2{
+    font-weight: 700;
+    font-size: 45px;
+    margin: 24px 0 70px;
+    color: white;
+    text-align: center;
+}
+.milestones-cards{
+    /* background-color: yellow; */
+    display: flex;
+    justify-content: space-between;
+}
+.milestones-card{
+    width: 290px;
+    border-radius: 15px;
+    background-color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+.milestones-card h3{
+    font-weight: 700;
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+.milestones-card p{
+    font-weight: 600;
+    font-size: 20px;
+}
+.testimonials{
+    margin-top: 100px;
+    margin-bottom: 110px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.testimonials h4{
+    text-transform: uppercase;
+    color: #0077ff;
+    font-weight: 600;
+    font-size: 20px;
+}
+.testimonials h2{
+    margin: 43px 0 50px;
+    font-size: 50px;
+    text-transform: capitalize;
+}
+.stars{
+    margin: 20px 0;
+}
+.stars img{
+    width: 20px;
+}
+.testimonials-cards{
+    display: flex;
+    justify-content: space-between; 
+}
+.testimonials-card{
+    padding: 30px 20px;
+    border-radius: 15px;
+    border: 1px solid #DDDDDD;
+    text-align: center;
+    width:20%;
+}
+
+.testimonials-card .card-img img{
+    width: 150px;
+    border-radius: 50%;
+}
+.testimonials-card p{
+    text-align: start;
+}
+.card-neme{
+    font-weight: 600;
+    text-transform: uppercase;
+    margin: 20px;
+}
+.card-position{
+    color: #666666;
+}
+/* FOOTER */
+.footer-logo{
+    display: flex;
+    align-items: center;
+   
+   
+}
+.footer-logo h3{
+    font-weight: 700;
+    font-size: 25px;
+    color: white;
+    margin-right: 10px;
+}
+.footer-logo p{
+    color: #79b2f2;
+}
+ .footer-contact{
+    display: flex;
+    align-items: center;
+    
+
+}
+.footer-contact h4{
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 18px;
+    color: #79b2f2;
+    margin: 15px ;
+}
+.footer-logo img{
+    width: 50px;
+}
+.footer-contact .logos img{
+    width: 50px;
+    border-radius: 50%;
+}
+footer{
+    background-color: #0077ff;
+    padding: 50px 0;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+}

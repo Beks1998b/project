@@ -1,0 +1,37 @@
+*  {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+body{
+    font-family: sans-serif;
+}
+.card { 
+width: 200px;
+
+}
+.card img {
+width: 200px;
+
+}
+.card h4 {
+    color: blue;
+font-size: 14px;
+margin: 7px 0;
+}
+.card h5,p {
+    color:rgb(79, 77, 77);
+    font-size: 14px;
+    padding: 5px 0;
+}
+.cards {
+  /*  border: solid red;*/
+/*width: 900px;*/
+ /* margin-left: 50px;*/
+margin-top: 50px;
+display: flex;
+justify-content: space-between;
+flex-wrap: wrap;
+}
+
+ 
